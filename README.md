@@ -2,7 +2,7 @@
 To sum it up, i love low level programming, and just working with low level languages in general (systems langs, ils and irs).
 
 #### a few projects (rn only one, and i stopped developing it because i have almost no time)
-- libelx (a library and a runtime bundled in one. its just an std and libc implementation)
+- libelx (a library and a runtime bundled in one. its just an std and libc implementation) i need a break from llvm, but i will get back to working on it as soon as i can publish tes.
 - tes (a testcases.jai basically)
 
 ### Some known coding challanges i am taking / took part in
