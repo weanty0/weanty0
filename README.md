@@ -5,6 +5,10 @@ To sum it up, i love low level programming, and just working with low level lang
 - libelx (a library and a runtime bundled in one. its just an std and libc implementation)
 - tes (a testcases.jai basically)
 
+### Some known coding challanges i am taking / took part in
+- [Advent Of Code 2026](adventofcode.com/2026) my solutions are in my [aoc](github.com/weanty0/aoc) repo.
+- [Project Euler](projecteuler.net) its in the [peuler](github.com/weanty0/peuler) repo.
+
 ### What I use
 -  Dell XPS 15 -> void linux
 
