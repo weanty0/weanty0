@@ -6,7 +6,9 @@ To sum it up, i love low level programming, and just working with low level lang
 - tes (a testcases.jai basically)
 
 ### Some known coding challanges i am taking / took part in
-- [Advent Of Code 2026](https://adventofcode.com/2026) my solutions are in my [aoc](https://github.com/weanty0/aoc) repo.
+- [Advent Of Code](https://adventofcode.com/) my solutions are in my [aoc](https://github.com/weanty0/aoc) repo.
+-- [2026](https://adventofcode.com/2026) - [aoc/26](https://github.com/weanty0/aoc/tree/main/26).
+
 - [Project Euler](https://projecteuler.net) its in the [peuler](https://github.com/weanty0/peuler) repo.
 
 ### What I use
